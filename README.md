@@ -4,53 +4,67 @@
 
 Разрабатываю AI-системы для бизнеса:
 
-* Telegram-ассистенты;
-* базы знаний и RAG;
-* AI-автоматизацию процессов;
-* интеграции с API и внешними сервисами;
-* observability и operational tooling для AI-систем.
+* 🤖 Telegram AI-ассистенты
+* 📚 базы знаний и RAG-системы
+* ⚙️ автоматизацию бизнес-процессов
+* 🔗 интеграции с API и внешними сервисами
+* 📊 observability и operational tooling для AI-платформ
 
 ---
 
-## Основной стек
+# 🛠 Основной стек
+
+### Backend & Infrastructure
 
 * Python
 * FastAPI
 * PostgreSQL
 * Docker
-* OpenAI / GigaChat
-* ChromaDB / FAISS / Weaviate
+
+### AI & Retrieval
+
+* OpenAI
+* GigaChat
+* ChromaDB
+* FAISS
+* Weaviate
+
+### Automation & Integrations
+
 * n8n
 * Telegram Bot API
+* REST API
 
 ---
 
-## Основные проекты
+# 🚀 Основные проекты
 
-### Assistant Flow
+## 🤖 Assistant Flow
 
 Платформа AI-ассистентов с:
 
-* retrieval pipeline;
-* RAG backend abstraction;
-* observability console;
-* retrieval diagnostics;
-* multimodal support;
-* runtime backend switching.
-
-### HR Assistant
-
-AI-система для обработки кандидатов:
-
-* intake / processing / delivery workflows;
-* scoring logic;
-* multimodal input;
-* AI matching;
-* asynchronous architecture.
+* retrieval pipeline
+* RAG backend abstraction
+* observability console
+* retrieval diagnostics
+* multimodal support
+* runtime backend switching
 
 ---
 
-## Основные направления
+## 📈 Competitor Monitor
+
+AI-система для анализа конкурентов и мониторинга рынка:
+
+* сбор и обработка данных
+* AI-анализ компаний и продуктов
+* генерация аналитических сводок
+* PDF-отчёты
+* автоматизация конкурентного анализа
+
+---
+
+# 🎯 Основные направления
 
 * AI-ассистенты
 * RAG и базы знаний
@@ -61,7 +75,20 @@ AI-система для обработки кандидатов:
 
 ---
 
-## Контакты
+# 📫 Контакты
 
-Telegram:
-https://t.me/AlexLvGul
+### Telegram
+
+👉 https://t.me/AlexLvGul
+
+---
+
+# 📌 GitHub Profile
+
+Здесь публикую:
+
+* AI-проекты
+* архитектурные решения
+* эксперименты с RAG
+* operational tooling
+* инженерные заметки по AI-системам
